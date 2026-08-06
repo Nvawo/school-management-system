@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>INS ICT Bootcamp — School Management Dashboard</h1>
+    <p>Manage student enrollments and track academic records</p>
+  </header>
+
+  <main class="container">
+    <!-- Form Section -->
+    <section class="card form-section">
+      <h2>Register New Student</h2>
+      <form id="student-form">
+        <div class="form-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" placeholder="e.g. Jane Doe" required />
+        </div>
+        
+        <div class="form-group">
+          <label for="grade">Grade / Class</label>
+          <select id="grade" required>
+            <option value="">Select Grade</option>
+            <option value="Grade 6">Grade 6</option>
+            <option value="Grade 7">Grade 7</option>
+            <option value="Grade 8">Grade 8</option>
+            <option value="Grade 10">Grade 10</option>
+            <option value="Form 2">Form 2</option>
+            <option value="Form 3">Form 3</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="track">Specialized Track</label>
+          <select id="track" required>
+            <option value="">Select Track</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Data Analysis">Data Analysis</option>
+            <option value="Graphic Design">Graphic Design</option>
+            <option value="Videography">Videography</option>
+            <option value="3D Modelling">3D Modelling</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Add Student</button>
+      </form>
+    </section>
+
+    <!-- Table Section -->
+    <section class="card list-section">
+      <h2>Enrolled Students (<span id="total-count">0</span>)</h2>
+      <table id="student-table">
+        <thead>
+          <tr>
+            <th>@</th>
+            <th>Full Name</th>
+            <th>Grade</th>
+            <th>Track</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="student-list">
+          <!-- Dynamic student rows will be inserted here -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 INS ICT Bootcamp Project. Built with HTML, CSS & JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
